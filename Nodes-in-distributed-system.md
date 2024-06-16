@@ -31,7 +31,7 @@ Servant configuration file should contain following properties:
      hard_failure_time = hard failure limit in milliseconds
      job_count = number of predefined jobs for current Servant node
 
-### Servant job
+## Servant job
 Servant job has following parameter:
 
      job[index].name = name that uniquely represents the job.
@@ -42,7 +42,7 @@ Servant job has following parameter:
      job[index].points = set of X and Y coordinates in format (n= 3-x1,y1,x2,y2,x3,y3)
 
 
-### Example - Servant node configuration
+## Example - Servant node configuration
 Example of Servant node configuration property file:
      
      bs.ip=127.0.0.1
