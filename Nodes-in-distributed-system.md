@@ -2,7 +2,7 @@ Two types of nodes exists in distributed system:
 * Bootstrap node
 * Servant node
 
-# Bootstrap node
+## Bootstrap node
 There is only one bootstrap node in the distributed system. Bootstrap node is used to support new Servant nodes to connect to the distributed network. Communication between Bootstrap node and Servant nodes are minimal and they communicate with each other only when Servant node has to join or leave distributed network. Bootstrap node don’t know the architecture of distributed and the way Servant nodes communicate with each other. Bootstrap node has to be always online in order to support new Servant node to join or leave distributed network.
 
 ### Bootstrap node configuration
@@ -14,7 +14,7 @@ To function properly we need to supply configuration file to Bootstrap node. Con
 
 
 
-# Servant node
+## Servant node
 Distributed system is made of mutually connected Servant nodes. Each Servant node is uniquely identified with ip address, port number and serventID.
 
 ### Servant node configuration
